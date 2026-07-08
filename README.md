@@ -29,7 +29,7 @@ C++ <img width="512" height="512" alt="image" src="https://github.com/user-attac
 
 Artificial Intelligence (AI) <img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/34b8f7b4-d1dd-4e84-a806-ea188b48dea2" />
 
-Machine Learning (ML)<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/b1a55a16-8be8-4cd6-b0b7-b7a184c563eb" />
+Machine Learning (ML)<img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/b1a55a16-8be8-4cd6-b0b7-b7a184c563eb" />
 
 Deep Learning
 Object-Oriented Programming (OOP)
