@@ -1,49 +1,49 @@
-Hi, I'm Huzaifa Ahadi 👋
-Passionate Developer & Tech Enthusiast 🚀
+<h1 align="center">Huzaifa Ahadi</h1>
+<p align="center">
+  <strong>Data Science undergraduate at NUST</strong> · Islamabad, Pakistan<br>
+  Machine learning · Deep learning · Natural language processing
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/huzaifa-ahadi-3b5255366/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/Connect_on_LinkedIn-0969DA?style=flat-square"></a>
+  <a href="https://github.com/huzaifaahadi10-star?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/Repositories-334155?style=flat-square&logo=github&logoColor=white"></a>
+</p>
 
-Python Developer | Java Programmer | ML Enthusiast
+I build predictive models and web applications. I’m especially interested in how people use predictions to make decisions, from planning around a smog warning to interpreting medical data. I’m currently exploring predictive representation learning in healthcare.
 
-👨‍💻 About Me
+**Open to remote and international internships** in data science and machine learning.
 
-I'm Huzaifa Ahadi, a passionate programmer and technology enthusiast who enjoys building real-world projects and learning modern technologies. I love solving problems, exploring software development, and continuously improving my skills in programming and intelligent systems.
+## Selected team projects
 
-🚀 Passionate about software development and modern technologies
-💻 Love building projects and learning new tools
-🧠 Interested in AI, Machine Learning, and Deep Learning
-📚 Continuously improving programming and development skills
+### [SmogSense](https://github.com/msomaan-khan/SmogSense) · Air quality forecasting in Lahore
 
-🛠️ Skills
-Python<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/9fad850f-dc5c-40f0-abd3-f8dc6d2da32b" />
+![Python](https://img.shields.io/badge/Python-275D90?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-B92B43?style=flat-square&logo=streamlit&logoColor=white) ![Time series](https://img.shields.io/badge/Time_series-475569?style=flat-square)
 
-Java<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/e90e20d6-82e9-4e80-bc1a-0aee06f323e4" />
+I co-developed a system that forecasts PM2.5 concentrations for the next 24 hours. I worked on data preparation, feature engineering, model evaluation and the Streamlit dashboard.
 
-MYSQL<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/498d0eea-091c-4b21-8c16-1b4da57f208f" />
+Our LSTM flagged **86 of 97 severe smog days (88.7% recall)**. Compared with a rule based on the previous 24 hours, it raised 10 fewer false alarms but missed 6 more smog days.
 
-NoSQL <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/00570de3-ea37-4e5b-8207-219b8f817147" />
+[Explore the results](https://github.com/msomaan-khan/SmogSense/tree/main/results) · [Read the architecture](https://github.com/msomaan-khan/SmogSense/blob/main/ARCHITECTURE.md)
 
-MongoDB <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/16ef2d7d-a7d2-4841-9d7b-3fa9c3cbf9e4" />
+### [fomo](https://github.com/asifaliansaree/fomo) · Events and sports court bookings
 
+![Node.js](https://img.shields.io/badge/Node.js-28643B?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-00684A?style=flat-square&logo=mongodb&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-475569?style=flat-square)
 
-C++ <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/3838703b-3b1b-467d-9fb4-0827acbd84b2" />
+I contributed to a web app for discovering events, joining groups and booking sports courts in Islamabad and Rawalpindi. Our team used a **10-minute hold** to give users time to complete a reservation and a unique MongoDB index to prevent double bookings.
 
+## Toolkit
 
-Artificial Intelligence (AI) <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/34b8f7b4-d1dd-4e84-a806-ea188b48dea2" />
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,sklearn,tensorflow,nodejs,mongodb,postgres,mysql,git,vscode&perline=6" width="252" alt="Python, Java, C++, JavaScript, scikit-learn, TensorFlow, Node.js, MongoDB, PostgreSQL, MySQL, Git and VS Code">
 
-Machine Learning (ML)<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/b1a55a16-8be8-4cd6-b0b7-b7a184c563eb" />
+| Area | Tools and techniques |
+| --- | --- |
+| Programming | Python, SQL, Java, C++, JavaScript |
+| Modeling | scikit-learn, TensorFlow, NLP, time series forecasting |
+| Data analysis | pandas, NumPy, Matplotlib, Power BI, Jupyter |
+| Web and databases | Node.js, REST APIs, HTML, CSS, MySQL, PostgreSQL, MongoDB |
+| Development | Git, GitHub, VS Code |
 
-Deep Learning
-Object-Oriented Programming (OOP)
-Data Analysis
-Problem Solving
+## GitHub activity
 
-📌 Featured Projects
-🤖 AI & NLP Projects
-Automatic Essay Grading System (BERT + NLP)
-Fake Product Review Detection (NLP + ML)
-🧠 Machine Learning Projects
-Disease Prediction System (Heart Disease + ML)
-💻 Backend Projects
-Online Quiz Management System (Backend + APIs)
-💻 Java OOP Projects
-Remote Patient Monitoring System (RPMS)
-Object-Oriented Programming Applications
+Through December 30, 2026, I made **56 commits** in December across these projects — [43 in SmogSense](https://github.com/msomaan-khan/SmogSense/commits?author=huzaifaahadi10-star&since=2026-11-30&until=2026-12-30) and [13 in fomo](https://github.com/asifaliansaree/fomo/commits?author=huzaifaahadi10-star&since=2026-11-30&until=2026-12-30).
+
+**Let’s connect** · [LinkedIn](https://www.linkedin.com/in/huzaifa-ahadi-3b5255366/) · [GitHub](https://github.com/huzaifaahadi10-star)
